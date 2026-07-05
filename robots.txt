@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://rmorado.github.io/traskelund/sitemap.xml
